@@ -1,0 +1,17 @@
+CVEs (Common Vulnerabilities and Exposures Scan)
+
+docker run --rm -v /var/run/docker.sock:/var/run/docker.sock aquasec/trivy image postgres:15
+
+docker run --rm -v /var/run/docker.sock:/var/run/docker.sock aquasec/trivy image redis:7.0
+
+I am a DevSecOps engineer. Analyze these raw Trivy scan results for my PostgreSQL container. Prioritize the top 3 CVEs I need to patch within the next 2 hours, and justify your ranking.
+
+I am a DevSecOps engineer. Analyze these raw Trivy scan results for my Redis container. Prioritize the top 3 CVEs I need to patch within the next 2 hours, and justify your ranking.
+
+https://github.com/Ugodara/week1-labs.git
+windows + v
+
+
+
+docker run --rm -v /var/run/docker.sock:/var/run/docker.sock aquasec/trivy image postgres:15
+docker run --rm -v /var/run/docker.sock:/var/run/docker.sock aquasec/trivy image redis:7.0
